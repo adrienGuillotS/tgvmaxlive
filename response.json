@@ -1,0 +1,61 @@
+{
+  "exp": 1768654082221,
+  "proposals": [
+    {
+      "arr": "2026-01-19T13:50",
+      "count": 26,
+      "dep": "2026-01-19T11:02",
+      "dest": "PARIS - GARE DE LYON - HALL 1 & 2",
+      "num": "9768",
+      "orig": "BELLEGARDE-SUR-VALSERINE GARE",
+      "type": "LYRI"
+    },
+    {
+      "arr": "2026-01-19T15:42",
+      "count": 13,
+      "dep": "2026-01-19T13:02",
+      "dest": "PARIS - GARE DE LYON - HALL 1 & 2",
+      "num": "9770",
+      "orig": "BELLEGARDE-SUR-VALSERINE GARE",
+      "type": "LYRI"
+    },
+    {
+      "arr": "2026-01-19T17:42",
+      "count": 26,
+      "dep": "2026-01-19T15:02",
+      "dest": "PARIS - GARE DE LYON - HALL 1 & 2",
+      "num": "9774",
+      "orig": "BELLEGARDE-SUR-VALSERINE GARE",
+      "type": "LYRI"
+    },
+    {
+      "arr": "2026-01-19T19:43",
+      "count": 34,
+      "dep": "2026-01-19T17:02",
+      "dest": "PARIS - GARE DE LYON - HALL 1 & 2",
+      "num": "9776",
+      "orig": "BELLEGARDE-SUR-VALSERINE GARE",
+      "type": "LYRI"
+    },
+    {
+      "arr": "2026-01-19T21:42",
+      "count": 10,
+      "dep": "2026-01-19T19:02",
+      "dest": "PARIS - GARE DE LYON - HALL 1 & 2",
+      "num": "9780",
+      "orig": "BELLEGARDE-SUR-VALSERINE GARE",
+      "type": "LYRI"
+    },
+    {
+      "arr": "2026-01-19T23:42",
+      "count": 16,
+      "dep": "2026-01-19T21:02",
+      "dest": "PARIS - GARE DE LYON - HALL 1 & 2",
+      "num": "9784",
+      "orig": "BELLEGARDE-SUR-VALSERINE GARE",
+      "type": "LYRI"
+    }
+  ],
+  "ratio": 0.4,
+  "updated": 1768653782221
+}
